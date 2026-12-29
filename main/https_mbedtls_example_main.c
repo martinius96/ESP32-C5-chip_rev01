@@ -1,11 +1,11 @@
 /*|-----------------------------------------------------------------------------------|*/
-/*|Project: Water Level Monitor - HTTPS - ESP32 + HC-SR04 / JSN-SR04T / HY-SRF05      |*/
-/*|ESP32 (DevKit, Generic) - ESP-IDF v6.1.1                                           |*/
+/*|Project: Water Level Monitor - HTTPS - ESP32-C5 + HC-SR04 / JSN-SR04T / HY-SRF05   |*/
+/*|ESP32 C5 (chip revision 0.1) - ESP-IDF v5.5-dev-3129-gd930a386dae-dirty            |*/
 /*|Author: Martin Chlebovec (martinius96)                                             |*/
 /*|E-mail: martinius96@gmail.com                                                      |*/
 /*|More info: your-iot.github.io/Watmonitor/                                          |*/
 /*|Test web interface for HTTPS protocol: https://hladinomer.eu/?lang=en              |*/
-/*|Revision: 27th Dec 2026                                                            |*/
+/*|Revision: 29th Dec 2026                                                            |*/
 /*|-----------------------------------------------------------------------------------|*/
 
 #include <string.h>
