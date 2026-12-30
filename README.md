@@ -1,4 +1,4 @@
-<img width="1036" height="150" alt="image" src="https://github.com/user-attachments/assets/c4280399-4883-4f95-847c-d3f61aca095d" /># ESP32-C5 sensor node - Chip revision 0.1
+# ESP32-C5 sensor node - Chip revision 0.1
 Sensor node project based on ESP32-C5 (chip revision 0.1) on the latest ESP-IDF where it was supported (commit: https://github.com/espressif/esp-idf/commit/d930a386dae78cfab75f313af3df67921e748fc4). Ultrasonic implementation + HTTPS POST request, compatible with Watmonitor.
 Tested on a DevkitC-1 board with early-sample ESP32-C5 chip with revision 0.1 that was unsupported from 16th April 2025.
 <img width="1151" height="540" alt="image" src="https://github.com/user-attachments/assets/a2bbe534-94b7-4dc6-99b3-618f6795ad53" />
